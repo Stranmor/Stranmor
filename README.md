@@ -16,7 +16,7 @@ protocol-heavy systems.
   negotiation, SSH, and TUI-safe previews.
 - **[d2-mcp-rs](https://github.com/Stranmor/d2-mcp-rs)** — safe D2 diagram
   rendering for AI agents through MCP.
-- **[tdata-rs](https://github.com/Stranmor/tdata-rs)** — a pure Rust parser for
+- **[hermes-tdata](https://github.com/Stranmor/hermes-tdata)** — a pure Rust parser for
   Telegram Desktop `tdata` storage and `grammers` session conversion.
 
 [stranmor.com](https://stranmor.com/)
