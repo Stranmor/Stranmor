@@ -8,7 +8,7 @@ Most agent demos fail at the same boundary: exclusive sessions collide, processe
 
 | Repository | Stack | Focus & Guarantees |
 | --- | --- | --- |
-| [**mcp-stdio-supervisor**](https://github.com/Stranmor/mcp-stdio-supervisor) | Rust&nbsp;·&nbsp;Tokio | Multi-client Unix-socket broker & loopback Streamable HTTP facade for stateful MCP servers; non-blocking `RwLock` control-plane cache, fail-closed `readOnlyHint` replay, `/proc`-verified daemon recycling, `zeroize` secret isolation. |
+| [**mcp-stdio-supervisor**](https://github.com/Stranmor/mcp-stdio-supervisor) | Rust&nbsp;·&nbsp;Tokio | Multi-client Unix-socket broker & loopback Streamable HTTP facade for stateful MCP servers; non-blocking `RwLock` control-plane cache, fail-closed `readOnlyHint` replay, process-verified daemon recycling, `zeroize` secret isolation. |
 | [**durable-effects**](https://github.com/Stranmor/durable-effects) | TS&nbsp;·&nbsp;PostgreSQL | Two-phase external effects gateway with lease-guarded readback-first reconciliation, attempt fencing, cronless epoch-fenced scheduler, L4 HTTP/2 failover proxy, and 1,500-day deterministic chaos simulator (DST). |
 | [**telegram-personal-mcp**](https://github.com/Stranmor/telegram-personal-mcp) | Rust&nbsp;·&nbsp;MTProto | Bounded personal-account Telegram MCP server with SHA-256 attachment caching, persistent SQLite send ledger, and human-approved mutation gates. |
 | [**hermes-tdata**](https://github.com/Stranmor/hermes-tdata) | Rust&nbsp;·&nbsp;[crates.io](https://crates.io/crates/hermes-tdata) | Pure Rust parser for local Telegram Desktop `tdata` storage with `grammers` session conversion; zero C++/Qt dependencies, offline-only. |
